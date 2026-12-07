@@ -127,10 +127,10 @@ document.addEventListener('alpine:init', () => {
         ],
         // Possible values for options.regPubKeyAlgs (narrowed to server support in `init()`)
         pubKeyAlgs: [
-            { label: 'ES384', value: 'es384' },
             { label: 'ML-DSA 44', value: 'mldsa44' },
             { label: 'ML-DSA 65', value: 'mldsa65' },
             { label: 'ML-DSA 87', value: 'mldsa87' },
+            { label: 'ES384', value: 'es384' },
             { label: 'Ed25519', value: 'ed25519' },
             { label: 'ES256', value: 'es256' },
             { label: 'RS256', value: 'rs256' },
