@@ -22,13 +22,13 @@ extra_scripts:
                         id="exampleDataDropdown" data-bs-toggle="dropdown" aria-expanded="false">
                         Load Example Data
                     </button>
-                    <ul class="dropdown-menu w-50" aria-labelledby="exampleDataDropdown">
-                        <li><button class="dropdown-item" id="loadValidBtn">🟢 Valid Combo</button></li>
-                        <li><button class="dropdown-item" id="loadValidCcTldBtn">🟢 Valid Combo (ccTLD)</button>
+                    <ul class="dropdown-menu" style="min-width: 50%; max-width: 100%;" aria-labelledby="exampleDataDropdown">
+                        <li><button class="dropdown-item text-wrap" id="loadValidBtn">🟢 Valid Combo</button></li>
+                        <li><button class="dropdown-item text-wrap" id="loadValidCcTldBtn">🟢 Valid Combo (ccTLD)</button>
                         </li>
-                        <li><button class="dropdown-item" id="loadInvalidBtn">🔴 Invalid Combo (too many
+                        <li><button class="dropdown-item text-wrap" id="loadInvalidBtn">🔴 Invalid Combo (too many
                                 labels)</button></li>
-                        <li><button class="dropdown-item" id="loadMissingBtn">🔴 Invalid Combo (origin
+                        <li><button class="dropdown-item text-wrap" id="loadMissingBtn">🔴 Invalid Combo (origin
                                 missing)</button></li>
                     </ul>
                 </div>
