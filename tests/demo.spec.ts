@@ -55,7 +55,7 @@ test.describe('registration', () => {
     expect(api.requests['/registration/options'][0]).toMatchObject({
       username: 'alice',
       userVerification: 'required',
-      algorithms: ['ed25519', 'es256', 'rs256'],
+      algorithms: ['es384', 'ed25519', 'es256', 'rs256'],
     });
   });
 

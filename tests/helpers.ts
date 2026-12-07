@@ -43,7 +43,7 @@ export async function mockApi(page: Page): Promise<MockApi> {
 
     switch (`${request.method()} ${path}`) {
       case 'GET /capabilities':
-        return route.fulfill({ json: { algorithms: ['ed25519', 'es256', 'rs256'] } });
+        return route.fulfill({ json: { algorithms: ['ed25519', 'es256', 'es384', 'rs256'] } });
       case 'POST /registration/options':
         return route.fulfill({
           json: {
