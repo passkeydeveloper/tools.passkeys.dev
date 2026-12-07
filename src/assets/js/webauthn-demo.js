@@ -107,7 +107,7 @@ document.addEventListener('alpine:init', () => {
             attestation: 'none',
             attachment: 'all',
             discoverableCredential: 'required',
-            regPubKeyAlgs: ['ed25519', 'es256', 'rs256'], // See `pubKeyAlgs` for possible values
+            regPubKeyAlgs: ['es384', 'ed25519', 'es256', 'rs256'], // See `pubKeyAlgs` for possible values
             regHints: [],
             // Authentication
             authUserVerification: 'preferred',
@@ -127,6 +127,7 @@ document.addEventListener('alpine:init', () => {
         ],
         // Possible values for options.regPubKeyAlgs (narrowed to server support in `init()`)
         pubKeyAlgs: [
+            { label: 'ES384', value: 'es384' },
             { label: 'ML-DSA 44', value: 'mldsa44' },
             { label: 'ML-DSA 65', value: 'mldsa65' },
             { label: 'ML-DSA 87', value: 'mldsa87' },
