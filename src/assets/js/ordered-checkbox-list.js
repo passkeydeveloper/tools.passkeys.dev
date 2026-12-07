@@ -2,6 +2,7 @@
  * @typedef {Object} OrderedCheckboxListItem
  * @property {string} value
  * @property {string} label
+ * @property {string} [detail] - Secondary text shown as a badge after the label.
  */
 
 /**
@@ -89,6 +90,13 @@ class OrderedCheckboxList extends HTMLElement {
             label.className = 'form-check-label';
             label.htmlFor = inputId;
             label.textContent = item.label;
+
+            if (item.detail) {
+                const detail = document.createElement('span');
+                detail.className = 'badge fw-normal bg-secondary-subtle text-secondary-emphasis';
+                detail.textContent = item.detail;
+                label.append(' ', detail);
+            }
 
             wrapper.append(input, label);
             this.append(wrapper);

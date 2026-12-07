@@ -82,7 +82,7 @@
 
                                 <template x-if="capabilitiesLoaded">
                                     <div class="col-12">
-                                        <p class="mb-1">Supported Public Key Algorithms<br>(most to least preferred)</p>
+                                        <p class="mb-1">Supported Public Key Algorithms <span class="text-body-secondary">(most to least preferred)</span></p>
                                         <ordered-checkbox-list id="reg-pubkey-algs-list"
                                             x-init="initRegPubKeyAlgsList($el)"
                                             @order-change="handleRegPubKeyAlgsOrderChange($event)"></ordered-checkbox-list>
@@ -93,7 +93,7 @@
                                 </template>
 
                                 <div class="col-12">
-                                    <p class="mb-1">Registration Hints (most to least preferred)</p>
+                                    <p class="mb-1">Registration Hints <span class="text-body-secondary">(most to least preferred)</span></p>
                                     <ordered-checkbox-list id="reg-hints-list" x-init="initRegHintsList($el)"
                                         @order-change="handleRegHintsOrderChange($event)"></ordered-checkbox-list>
                                     <p class="mb-0 small text-body-secondary">

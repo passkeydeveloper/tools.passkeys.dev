@@ -127,13 +127,13 @@ document.addEventListener('alpine:init', () => {
         ],
         // Possible values for options.regPubKeyAlgs (narrowed to server support in `init()`)
         pubKeyAlgs: [
-            { label: 'ES384', value: 'es384' },
-            { label: 'ML-DSA 44', value: 'mldsa44' },
-            { label: 'ML-DSA 65', value: 'mldsa65' },
-            { label: 'ML-DSA 87', value: 'mldsa87' },
-            { label: 'Ed25519', value: 'ed25519' },
-            { label: 'ES256', value: 'es256' },
-            { label: 'RS256', value: 'rs256' },
+            { label: 'ML-DSA-87', detail: '-50', value: 'mldsa87' },
+            { label: 'ML-DSA-65', detail: '-49', value: 'mldsa65' },
+            { label: 'ML-DSA-44', detail: '-48', value: 'mldsa44' },
+            { label: 'ES384', detail: '-35', value: 'es384' },
+            { label: 'Ed25519', detail: '-8', value: 'ed25519' },
+            { label: 'ES256', detail: '-7', value: 'es256' },
+            { label: 'RS256', detail: '-257', value: 'rs256' },
         ],
         // Possible values for options.regUserVerification and options.authUserVerification
         userVerificationOpts: [
