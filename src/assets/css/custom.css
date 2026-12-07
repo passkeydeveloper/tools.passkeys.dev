@@ -212,3 +212,8 @@ body {
 #advanced-settings-tips-tricks {
     max-width: min(90vw, 40rem);
 }
+
+/* Raise the smaller badge text so it's centered on the label text, not just sharing its baseline */
+ordered-checkbox-list .badge {
+    vertical-align: 0.125em;
+}
